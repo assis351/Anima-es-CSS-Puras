@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeria CSS Pura</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="page">
+        <header class="hero">
+            <h1>Galeria CSS Pura</h1>
+            <p>Exemplo de animações e navegação usando apenas HTML e CSS, sem JavaScript.</p>
+        </header>
+
+        <section class="section">
+            <h2>Galeria de cards animada</h2>
+            <div class="grid-gallery">
+                <article class="card">
+                    <div class="card-image image-1"></div>
+                    <div class="card-info">
+                        <h3>Praia Tropical</h3>
+                        <p>Hover para ver a descrição aparecer com efeito suave.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image image-2"></div>
+                    <div class="card-info">
+                        <h3>Montanha</h3>
+                        <p>Animação de zoom e gradiente transitório.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image image-3"></div>
+                    <div class="card-info">
+                        <h3>Cidade</h3>
+                        <p>Layout responsivo com transição suave no hover.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image image-4"></div>
+                    <div class="card-info">
+                        <h3>Deserto</h3>
+                        <p>Contraste de cores e animação de sombra.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Slider automático CSS</h2>
+            <div class="slider">
+                <input type="radio" name="slide" id="slide1" checked />
+                <input type="radio" name="slide" id="slide2" />
+                <input type="radio" name="slide" id="slide3" />
+
+                <div class="slides">
+                    <label class="slide" for="slide1" id="item1">
+                        <div class="slide-image image-1"></div>
+                        <div class="slide-caption">Amanhecer na praia</div>
+                    </label>
+                    <label class="slide" for="slide2" id="item2">
+                        <div class="slide-image image-2"></div>
+                        <div class="slide-caption">Refúgio nas montanhas</div>
+                    </label>
+                    <label class="slide" for="slide3" id="item3">
+                        <div class="slide-image image-3"></div>
+                        <div class="slide-caption">Noite urbana</div>
+                    </label>
+                </div>
+
+                <div class="controls">
+                    <label for="slide1" class="control"></label>
+                    <label for="slide2" class="control"></label>
+                    <label for="slide3" class="control"></label>
+                </div>
+            </div>
+            <p class="note">O slider muda automaticamente graças a animações CSS. Clique nos círculos para trocar
+                manualmente.</p>
+        </section>
+    </main>
+</body>
+
+</html>
